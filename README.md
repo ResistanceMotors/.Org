@@ -1,2 +1,2 @@
 # .Org
-@ResistanceMotors, dev@Resist.Motord.ManufactiringAsCode.UniSocial.net, Manufacturing As Code &amp; Symbiotic.AI
+@ResistanceMotors, dev@Resist.Motors.ManufactiringAsCode.UniSocial.net, Manufacturing As Code &amp; Symbiotic.AI
